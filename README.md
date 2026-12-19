@@ -46,15 +46,14 @@ Format conseillé : portrait (vertical), environ 900 × 1125 pixels, en JPG, moi
 
 Les visuels d'océan (`lever-soleil-ocean.jpg`, `coucher-soleil.jpg`, `ocean-nuit.jpg`, `horizon-doux.jpg`) se remplacent de la même façon, avec de vraies photos au format paysage.
 
-## L'accueil (sans vidéo)
+## La vidéo d'accueil (VSL)
 
-L'accueil n'a plus de VSL : un texte (mon parcours), la section « Bilan individuel » et l'encart de réservation (50 € TTC, 60 minutes) la remplacent. Les styles sont dans `assets/css/vsl.css`, le chargement au clic du témoignage YouTube dans `assets/js/vsl.js`.
-Les anciens fichiers vidéo (`assets/video/vsl-v3/`, `assets/img/vsl-poster.jpg`) ne sont plus utilisés par aucune page.
+La VSL est découpée en petits morceaux pour une lecture fluide (format HLS), dans `assets/video/vsl-v3/` : deux qualités (1080p et 720p), choisies automatiquement selon la connexion.
+Pour remplacer la vidéo, on crée un nouveau dossier (par exemple `vsl-v4`) et on change le lien `data-src` dans `index.html` : les visiteurs voient tout de suite la nouvelle version, sans attendre que leur cache se vide.
 
-## Le questionnaire du bilan individuel (Tally)
+## Le formulaire d'appel (Tally)
 
-Tous les boutons « Je réserve mon bilan individuel » (et « Bilan individuel » dans le menu) mènent à ton formulaire Tally : https://tally.so/r/44M0qY
-Le questionnaire est une étape obligatoire : ne remplace jamais ce lien par le lien Calendly direct. C'est Tally qui renvoie ensuite vers Calendly (choix du créneau et paiement Stripe).
+Tous les boutons « Réserver mon appel gratuit » mènent à ton formulaire Tally : https://tally.so/r/44M0qY
 Si tu changes de formulaire, remplace ce lien partout (rechercher / remplacer dans tous les fichiers).
 
 À régler dans Tally :
