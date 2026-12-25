@@ -122,3 +122,51 @@
 .yt-poster { padding: 0; cursor: pointer; background: none; }
 .tmo-video-note { margin: 10px 0 0; font-size: .88rem; color: var(--ink-soft); }
 @media (prefers-reduced-motion: reduce) { .vsl-more span { animation: none; } }
+
+/* ---------- Accueil v3 : témoignages vidéo et bouton visibles dès l'arrivée ---------- */
+.home-hero { padding: 20px 0 30px; }
+.home-hero-inner { display: block; max-width: 1180px; text-align: center; }
+.home-hero-head { display: flex; flex-direction: column; align-items: center; }
+.home-hero .vsl-proof { justify-content: center; }
+.home-hero-lead { margin: 0 0 18px; }
+.hero-videos { display: grid; grid-auto-flow: column; grid-auto-columns: 84%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
+  margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 8px; scrollbar-width: none; text-align: left; }
+.hero-videos::-webkit-scrollbar { display: none; }
+.hero-video { margin: 0; scroll-snap-align: center; }
+.hero-video .yt-video { border: 2px solid rgba(251, 246, 239, .85); box-shadow: 0 24px 50px -26px rgba(0, 0, 0, .8); }
+.hero-video .vsl-play { width: 62px; }
+.hero-video .vsl-play::before { border-left-width: 19px; border-top-width: 11px; border-bottom-width: 11px; }
+.hero-video figcaption { margin-top: 8px; font-size: .86rem; line-height: 1.4; color: var(--on-dark-soft); }
+.hero-video figcaption strong { font-family: var(--serif); color: var(--cream); }
+.hero-video-src { opacity: .75; }
+.hero-swipe { margin: 4px 0 0; font-size: .8rem; font-weight: 700; color: var(--sand); opacity: .85; }
+.home-hero-cta { margin-top: 16px; align-items: center; }
+.hero-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; }
+@media (min-width: 900px) {
+  .home-hero { padding: 36px 0 46px; }
+  .home-hero-inner { grid-template-columns: none; }
+  .home-hero-head { align-items: center; text-align: center; }
+  .home-hero .vsl-proof { justify-content: center; }
+  .vsl-title { max-width: 30ch; }
+  .hero-videos { grid-auto-flow: row; grid-template-columns: 1fr 1fr; gap: 26px; overflow: visible; margin: 6px auto 0; padding: 0; max-width: 1060px; }
+  .hero-swipe { display: none; }
+  .home-hero-cta { align-items: center; margin-top: 22px; }
+}
+/* Mon parcours : photo de Nathan à côté du texte */
+.home-story-photo { margin: 0 0 22px; display: flex; align-items: center; gap: 14px; }
+.home-story-photo img { width: 74px; height: 74px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; border: 3px solid var(--sand); }
+.home-story-photo figcaption { font-size: .9rem; color: var(--ink-soft); }
+.home-story-photo figcaption strong { display: block; font-family: var(--serif); font-size: 1.08rem; color: var(--ink); }
+@media (min-width: 900px) {
+  .home-story-inner { max-width: 1080px; display: grid; grid-template-columns: 340px 1fr; gap: 56px; align-items: start; }
+  .home-story-photo { display: block; position: sticky; top: calc(var(--header-h) + 24px); margin: 0; }
+  .home-story-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 22px; border: 0; box-shadow: var(--shadow); }
+  .home-story-photo figcaption { margin-top: 12px; }
+}
+@media (max-width: 899px) {
+  .home-hero .hero-chip-opt { display: none; }
+  .home-hero .vsl-title { font-size: 1.42rem; margin-bottom: 10px; }
+  .home-hero-lead { font-size: 1rem; margin-bottom: 14px; }
+  .hero-video-src { display: none; }
+  .hero-video figcaption { font-size: .8rem; }
+}
