@@ -48,13 +48,12 @@ Les visuels d'océan (`lever-soleil-ocean.jpg`, `coucher-soleil.jpg`, `ocean-nui
 
 ## L'accueil (sans vidéo)
 
-L'accueil n'a plus de VSL : un texte (mon parcours), la section « Bilan individuel » et l'encart de réservation (50 € TTC, 60 minutes) la remplacent. Les styles sont dans `assets/css/vsl.css`, le chargement au clic du témoignage YouTube dans `assets/js/vsl.js`.
+L'accueil n'a plus de VSL : un texte (mon parcours), la section « L'appel découverte » et l'encart de réservation la remplacent. Styles : `assets/css/vsl.css`. Le témoignage YouTube se charge au clic (`assets/js/vsl.js`).
 Les anciens fichiers vidéo (`assets/video/vsl-v3/`, `assets/img/vsl-poster.jpg`) ne sont plus utilisés par aucune page.
 
-## Le questionnaire du bilan individuel (Tally)
+## Le formulaire d'appel (Tally)
 
-Tous les boutons « Je réserve mon bilan individuel » (et « Bilan individuel » dans le menu) mènent à ton formulaire Tally : https://tally.so/r/44M0qY
-Le questionnaire est une étape obligatoire : ne remplace jamais ce lien par le lien Calendly direct. C'est Tally qui renvoie ensuite vers Calendly (choix du créneau et paiement Stripe).
+Tous les boutons « Réserver mon appel gratuit » mènent à ton formulaire Tally : https://tally.so/r/44M0qY
 Si tu changes de formulaire, remplace ce lien partout (rechercher / remplacer dans tous les fichiers).
 
 À régler dans Tally :
